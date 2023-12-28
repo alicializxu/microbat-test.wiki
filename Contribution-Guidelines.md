@@ -6,6 +6,26 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
 1. **Keep Issue title standardized**: In order to manage issues more systematically and facilitate future resolution and tracking, please standardize the format of issue title. Issue title should start with `Microbat-(num):`, among them `(num)`is the serial number of the issue. The specific example is as follows: <br>
 `Microbat-1234: I have a new bug.`
 1. **Suggest using a standardized issue body format**: In order to have a clearer understanding of the issue and resolve it as soon as possible, we suggest that you use a standardized issue template. This way, personnel who solve issues will be able to locate the problem more quickly and accurately. The issue template is as follows:<br>
+```
+#Details:
+  Types:                (bug|improvement|task|new feature...)
+  Priority:             (major|minor...)
+  Affects Version:   
+  Component/s:          (describe the subpart of the issue)
+  Labels:
+
+#Description:
+  (Briefly describe what the issue you have encountered is.)
+  (Screenshots of codes can be added to help explain your issue.)
+  (If the type you propose is not a bug, you only need to complete this part)
+
+#Stack trace：
+  (You can paste your stack trace code here.)
+
+#Reault:
+  Desired Output：
+  Actual Output：
+```
 
 # Pull request Guidelines
 
