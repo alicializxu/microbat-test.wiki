@@ -3,8 +3,9 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
 1. **Keep Commits Atomic**: Each commit should represent a single logical change. Avoid bundling unrelated changes in a single commit.
 1. **Use Conventional Commits**: The project uses [commitlint](https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional) to validate commit messages. Follow the [conventional commits specification](https://www.conventionalcommits.org/en/v1.0.0/) for your commit messages. 
 # Issue Guidelines
-1. **Keep Issue title standardized**: In order to manage issues more systematically and facilitate future resolution and tracking, please standardize the format of issue title. Issue title should start with `Microbat-(num):`, among them `(num)`is the serial number of the issue. The specific example is as follows:
+1. **Keep Issue title standardized**: In order to manage issues more systematically and facilitate future resolution and tracking, please standardize the format of issue title. Issue title should start with `Microbat-(num):`, among them `(num)`is the serial number of the issue. The specific example is as follows: <br>
 `Microbat-1234: I have a new bug.`
+1. **Suggest using a standardized issue body format**: 
 
 # Pull request Guidelines
 
