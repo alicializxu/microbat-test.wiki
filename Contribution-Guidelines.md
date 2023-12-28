@@ -28,5 +28,6 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
   ```
 
 # Pull request Guidelines
-
+1. **[delete-branch]keyword**: If the branch created for the pull request is unlikely to be used in the future, you can include a specific keyword `[delete-branch]` in the pull request title. Workflows will validate this keyword after the pull request is merged and delete the branch accordingly.
+2. If the pull request is related to a certain issue, specify the issue number by including the issue header "Microbat-XXXX: " at the beginning of the pull request title.
 
