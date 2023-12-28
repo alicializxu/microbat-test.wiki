@@ -2,7 +2,9 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
 # Commit Guidelines
 1. **Keep Commits Atomic**: Each commit should represent a single logical change. Avoid bundling unrelated changes in a single commit.
 2. **Use Conventional Commits**: Follow the [conventional commits specification](https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional) for your commit messages.
+
 Commit message format: `type(scope): some message`.
+
 Example commit messages:
 * **feat(master): add new feature xyz**
 * **fix(scope): some Message**
