@@ -22,7 +22,7 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
   #Stack trace：
     (You can paste your stack trace code here.)
 
-  #Reault:
+  #Result:
     Desired Output：
     Actual Output：
   ```
