@@ -4,8 +4,8 @@ Welcome to the microbat-test repository! We appreciate your interest in contribu
 1. **Use Conventional Commits**: Follow the [conventional commits specification](https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional) for your commit messages. 
 <br />Commit message format: `type(scope): some message`. 
 <br />Example commit messages:
-<br /> `**feat(master): add new feature xyz**`
-<br /> `**fix(scope): some Message**`
+<br /> `feat(master): add new feature xyz`
+<br /> `fix(scope): some Message`
 # Issue Guidelines
 
 # Pull request Guidelines
